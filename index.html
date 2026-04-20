@@ -7,6 +7,7 @@
     <title>Coachly | Professional Online Fitness Coaching</title>
     <meta name="description"
         content="Professional Online Coaching That Actually Gets Results. Skip the random Instagram advice and get a science-based structured coaching program.">
+    <link rel="icon" type="image/png" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -20,7 +21,9 @@
     <!-- Navbar -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">COACHLY<span>.</span></div>
+            <a href="#home" class="logo">
+                <img src="logo2.png" alt="Coachly" class="logo-img">
+            </a>
             <div class="nav-links">
                 <a href="#how-it-works">How It Works</a>
                 <a href="#system">The System</a>
@@ -34,21 +37,31 @@
     <main>
         <!-- Hero Section -->
         <section class="hero" id="home">
-            <div class="hero-bg">
-                <!-- Fallback overlay gradient -->
-                <div class="hero-overlay"></div>
-                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop"
-                    alt="Athlete training in gym" class="hero-img">
-            </div>
+            <div class="hero-bg-gradient"></div>
 
-            <div class="container hero-content">
-                <span class="badge">Limited Spots Available</span>
-                <h1>Professional Online Coaching That <span class="text-accent">Actually Gets Results.</span></h1>
-                <p>Skip the random Instagram advice. Get a science-based, structured coaching program delivered straight
-                    to your phone. Built for gym-goers who are serious about their physique.</p>
-                <div class="hero-btns">
-                    <a href="#pricing" class="btn btn-primary">Start Your Transformation</a>
-                    <a href="https://wa.me/123456789" target="_blank" class="btn btn-secondary">Talk to a Coach</a>
+            <div class="container hero-split">
+                <!-- LEFT SIDE -->
+                <div class="hero-left">
+                    <h1>Professional Online Coaching That <span class="text-accent">Actually Gets Results.</span></h1>
+                    <p>Skip the random Instagram advice. Get a science-based, structured coaching program delivered straight
+                        to your phone. Built for gym-goers who are serious about their physique.</p>
+                    
+                    <div class="urgency-text">Limited Spots Available</div>
+                    
+                    <div class="hero-btns" style="justify-content: flex-start;">
+                        <a href="#pricing" class="btn btn-primary">Start Your Transformation</a>
+                        <a href="https://wa.me/123456789" target="_blank" class="btn btn-secondary">Talk to a Coach</a>
+                    </div>
+
+                    <div class="payment-trust-line" style="justify-content: flex-start; margin-top: 16px;">
+                        <i data-lucide="shield-check"></i>
+                        <span>Secure Payments via CliQ (Jordan)</span>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="hero-mockup">
+                    <img src="hero-app.jpg" alt="Coachly App Preview" class="mockup-img">
                 </div>
             </div>
         </section>
@@ -66,7 +79,7 @@
                 </div>
                 <div class="trust-item">
                     <i data-lucide="shield-check" class="trust-icon"></i>
-                    <span><strong>Secure</strong> 256-bit SSL Payments</span>
+                    <span>Secure Payments via CliQ (Jordan)</span>
                 </div>
             </div>
         </section>
@@ -267,6 +280,11 @@
                             data-price="229">Start Now</button>
                     </div>
                 </div>
+
+                <div class="payment-trust-line" style="margin-top: 48px;">
+                    <i data-lucide="shield-check"></i>
+                    <span>Fast & Secure Payments via CliQ (Jordan)</span>
+                </div>
             </div>
         </section>
 
@@ -328,7 +346,7 @@
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <h2>COACHLY<span>.</span></h2>
+                <img src="logo2.png" alt="Coachly" class="footer-logo-img">
                 <p>Professional coaching for serious results.</p>
             </div>
             <div class="footer-links">
